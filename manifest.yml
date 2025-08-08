@@ -5,6 +5,6 @@ metadata:
 spec:
   containers:
   - name: nginx
-    image: arsh000/todo-app:2
+    image: arsh000/todo-app:c25d9c448b7270e2f10a735b1ad37d010560fbfb
     ports:
     - containerPort: 80
